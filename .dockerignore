@@ -1,0 +1,13 @@
+.git
+.gitignore
+.dockerignore
+README.md
+*.md
+Jenkinsfile
+build.sh
+deploy.sh
+screenshots/
+docker-compose.yml
+.env
+node_modules
+npm-debug.log
