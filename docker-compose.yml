@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  web:
+    image: niranjanamohan180/devops-build-dev:latest
+    container_name: devops-build-app
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:80/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
